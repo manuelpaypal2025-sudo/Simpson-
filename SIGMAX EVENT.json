@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "evmx1x843134",
+      "name": "NEW EVENT",
+      "desc": "Kaa",
+      "starts": "2026-11-29",
+      "ends": "2026-11-30",
+      "rewards": [
+        {
+          "type": "avatar",
+          "id": 10
+        },
+        {
+          "type": "banner",
+          "id": 18
+        },
+        {
+          "type": "banner",
+          "id": 0
+        }
+      ]
+    }
+  ]
+}
