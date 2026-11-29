@@ -1,4 +1,26 @@
 {
   "version": 1,
-  "events": []
+  "events": [
+    {
+      "id": "evmx1wyn8l77",
+      "name": "NEW EVENT",
+      "desc": "Oa",
+      "starts": "2026-11-29",
+      "ends": "2026-11-30",
+      "rewards": [
+        {
+          "type": "avatar",
+          "id": 6
+        },
+        {
+          "type": "banner",
+          "id": 3
+        },
+        {
+          "type": "coin",
+          "amount": 10000
+        }
+      ]
+    }
+  ]
 }
