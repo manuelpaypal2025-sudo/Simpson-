@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "events": []
+  "events": [
+    {
+      "id": "evmx3hpcgz87",
+      "name": "NEW EVENT",
+      "rewards": []
+    }
+  ]
 }
