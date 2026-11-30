@@ -1,46 +1,4 @@
 {
   "version": 1,
-  "events": [
-    {
-      "id": "evmx3hizlz21",
-      "name": "NEW EVENT",
-      "type": "level",
-      "alert": true,
-      "desc": "Avatar's special",
-      "starts": "2026-11-30",
-      "ends": "2026-12-31",
-      "rewards": [
-        {
-          "type": "avatar",
-          "id": 6,
-          "lv": 5
-        },
-        {
-          "type": "avatar",
-          "id": 5,
-          "lv": 10
-        },
-        {
-          "type": "avatar",
-          "id": 9,
-          "lv": 15
-        },
-        {
-          "type": "avatar",
-          "id": 2,
-          "lv": 20
-        },
-        {
-          "type": "avatar",
-          "id": 41,
-          "lv": 25
-        },
-        {
-          "type": "avatar",
-          "id": 28,
-          "lv": 30
-        }
-      ]
-    }
-  ]
+  "events": []
 }
